@@ -29,6 +29,12 @@ export const associationBadges: BadgeItem[] = [
     href: "https://kraket.nl/en",
     imageSrc: "/logos/kraket.png",
   },
+  {
+    id: "vu-ams-core",
+    label: "VU-AMS CORE — Dream Team MIND",
+    href: "https://www.vu-ams.nl/vu-ams-core/",
+    imageSrc: "/logos/vu-ams.png",
+  },
 ];
 
 export const heroIntro = {
